@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standing Banner INIJO LAUNDRY (60x160)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Proporsi Standing Banner 60x160 cm (Rasio 1 : 2.66) */
+        .banner-container {
+            width: 600px; 
+            min-height: 1600px; 
+            background: white;
+            position: relative;
+            border: 1px solid #bae6fd;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 50px rgba(0,0,0,0.1);
+        }
+
+        .bg-navy { background-color: #1e293b; }
+        .text-navy { color: #1e293b; }
+        .bg-water { background-color: #0ea5e9; }
+        .text-water { color: #0ea5e9; }
+        .bg-water-light { background-color: #f0f9ff; }
+
+        .divider-custom {
+            height: 6px;
+            width: 120px;
+            background: #0ea5e9;
+            margin: 1.5rem auto;
+            border-radius: 3px;
+        }
+
+        .alert-box {
+            border-left: 6px solid #ef4444;
+        }
+
+        @keyframes shine {
+            0% { opacity: 0.5; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.1); }
+            100% { opacity: 0.5; transform: scale(1); }
+        }
+        .animate-shine {
+            animation: shine 2s infinite ease-in-out;
+        }
+
+        /* Safe Zone Penyangga Banner */
+        .safe-bottom {
+            padding-bottom: 80px; 
+        }
+
+        /* Styling untuk Logo Container */
+        .logo-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .logo-img {
+            max-width: 320px; 
+            height: auto;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="banner-container overflow-hidden">
+        
+        <!-- Header Section with Logo -->
+        <header class="pt-20 pb-12 px-12 text-center bg-gradient-to-b from-sky-50 to-white flex flex-col items-center">
+            <div class="logo-container mb-2">
+                <img src="https://ckcore.github.io/menuxo/uploads/inijo%20w%20outline-01.png" 
+                     alt="INIJO LAUNDRY Logo" 
+                     class="logo-img"
+                     onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='block';">
+                <div id="logo-fallback" class="hidden font-extrabold text-5xl tracking-tighter text-navy italic uppercase">INIJO LAUNDRY</div>
+            </div>
+            
+            <div class="divider-custom"></div>
+            
+            <h1 class="text-3xl font-black text-slate-800 leading-tight mt-6 uppercase tracking-wider">
+                Pilih Perawatan Tepat
+            </h1>
+            <p class="text-xl text-slate-500 mt-4 px-10 font-medium italic leading-relaxed">
+                "Pastikan Anda memilih layanan yang sesuai dengan kebutuhan Anda."
+            </p>
+        </header>
+
+        <!-- Main Content Section -->
+        <div class="px-12 flex-grow py-10 space-y-16">
+            
+            <!-- Kiloan Section -->
+            <div class="rounded-3xl border border-sky-200 bg-water-light overflow-hidden shadow-sm">
+                <div class="bg-water py-6 px-10 text-white flex justify-between items-center">
+                    <div class="flex items-center gap-4">
+                        <i data-lucide="waves" class="w-8 h-8 text-sky-100"></i>
+                        <span class="font-bold tracking-[0.2em] uppercase text-xl text-white">Layanan Kiloan</span>
+                    </div>
+                </div>
+                <div class="p-10 space-y-8">
+                    <div class="flex justify-between items-center border-b border-sky-100 pb-6">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="scale" class="w-6 h-6 text-water"></i>
+                            <span class="text-sm font-bold text-sky-600 uppercase tracking-widest">Proses</span>
+                        </div>
+                        <span class="text-xl font-bold text-slate-700">Timbang & Cuci Massal</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-sky-100 pb-6">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="search" class="w-6 h-6 text-water"></i>
+                            <span class="text-sm font-bold text-sky-600 uppercase tracking-widest">Pemeriksaan</span>
+                        </div>
+                        <span class="text-xl font-bold text-slate-700">Standar (Per Nota)</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-sky-100 pb-6">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="droplets" class="w-6 h-6 text-red-400"></i>
+                            <span class="text-sm font-bold text-sky-600 uppercase tracking-widest">Warna</span>
+                        </div>
+                        <span class="text-xl font-bold text-red-500 italic uppercase">Campur</span>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl alert-box flex gap-5 border border-sky-100 shadow-inner">
+                        <i data-lucide="alert-triangle" class="w-10 h-10 text-red-600 shrink-0"></i>
+                        <p class="text-sm text-red-800 font-bold leading-relaxed uppercase">
+                            Risiko luntur & kerusakan kain sensitif tanggung jawab pelanggan. Kami tidak mengecek pakaian satu per satu.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual Separator -->
+            <div class="flex justify-center -my-10 relative z-10">
+                <div class="bg-white px-8 py-3 rounded-full border-2 border-sky-200 text-sm font-black text-sky-500 tracking-[0.3em] uppercase flex items-center gap-3 shadow-md">
+                    <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    ATAU PILIH PREMIUM
+                    <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                </div>
+            </div>
+
+            <!-- Satuan Section -->
+            <div class="rounded-3xl border-4 border-navy bg-white overflow-hidden shadow-2xl transform scale-105">
+                <div class="bg-navy py-8 px-10 text-white flex justify-between items-center">
+                    <div class="flex items-center gap-4">
+                        <i data-lucide="sparkles" class="w-10 h-10 text-sky-400 animate-shine"></i>
+                        <div class="flex flex-col">
+                            <span class="font-bold tracking-[0.2em] uppercase text-xl text-sky-100 leading-tight">Layanan Satuan</span>
+                            <span class="text-[10px] tracking-[0.3em] font-black text-sky-400 uppercase mt-1">Special Attention Care</span>
+                        </div>
+                    </div>
+                    <span class="bg-sky-500 text-xs font-black px-4 py-1.5 rounded-full text-white shadow-lg">TERBAIK</span>
+                </div>
+                <div class="p-10 space-y-8">
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-6">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="eye" class="w-7 h-7 text-navy opacity-30"></i>
+                            <span class="text-sm font-bold text-slate-400 uppercase tracking-widest">Pemeriksaan</span>
+                        </div>
+                        <span class="text-xl font-black text-navy uppercase">Per Potong</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-6">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="layers" class="w-7 h-7 text-navy opacity-30"></i>
+                            <span class="text-sm font-bold text-slate-400 uppercase tracking-widest">Pemisahan</span>
+                        </div>
+                        <span class="text-xl font-black text-navy uppercase">Warna & Bahan</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-6">
+                        <div class="flex items-center gap-4">
+                            <i data-lucide="wand-2" class="w-7 h-7 text-navy opacity-30"></i>
+                            <span class="text-sm font-bold text-slate-400 uppercase tracking-widest">Noda</span>
+                        </div>
+                        <span class="text-xl font-black text-navy italic uppercase">Detailing</span>
+                    </div>
+                    <div class="bg-sky-50 p-6 rounded-2xl border border-sky-100 shadow-inner flex gap-5">
+                        <i data-lucide="info" class="w-10 h-10 text-navy shrink-0 opacity-80"></i>
+                        <p class="text-sm text-navy font-black leading-relaxed uppercase italic text-left">
+                            Perhatian Khusus: Tim kami memberikan ketelitian tinggi untuk memastikan setiap noda ditangani dengan tepat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer Section -->
+        <footer class="bg-navy text-white pt-20 pb-24 px-12 text-center mt-auto safe-bottom">
+            <div class="text-md font-bold mb-10 uppercase tracking-[0.4em] text-sky-400">Hubungi Kasir Kami</div>
+            <div class="space-y-6 max-w-sm mx-auto">
+                <div class="flex justify-center items-center gap-5 bg-white/10 py-5 rounded-3xl border border-white/5 shadow-inner">
+                    <i data-lucide="phone" class="w-8 h-8 text-sky-400"></i>
+                    <span class="text-2xl font-bold tracking-wider">0821-2200-9059</span>
+                </div>
+                <div class="flex justify-center items-center gap-5 bg-white/10 py-5 rounded-3xl border border-white/5 shadow-inner">
+                    <i data-lucide="instagram" class="w-8 h-8 text-sky-400"></i>
+                    <span class="text-2xl font-bold tracking-wider">@INIJOLAUNDRY</span>
+                </div>
+            </div>
+            <div class="mt-16 text-[10px] text-slate-400 uppercase tracking-[0.5em] flex justify-center items-center gap-4">
+                <i data-lucide="award" class="w-5 h-5 text-sky-400"></i>
+                Premium Care • Honest Service • Professional
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
